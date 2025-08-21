@@ -1,0 +1,19 @@
+{
+  "name": "tsdown-types-gen-bug",
+  "version": "1.0.0",
+  "main": "dist/index.mjs",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "tsdown": "^0.14.1",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@vueuse/core": "^13.7.0",
+    "up-fetch": "^2.4.0"
+  }
+}
